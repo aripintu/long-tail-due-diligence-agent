@@ -90,6 +90,9 @@ JUP / SOL on Orca, $406.9K reserve; JUP / USDC on Meteora, $174.9K
 reserve) — each with 24h volume, price change and buys/sells, all
 sourced from GeckoTerminal. Full memos: `examples/memo-sol.md`,
 `examples/memo-jup.md`, `examples/memo-bonk.md`.
+## Demo video
+Watch the agent run (2:33, no audio): [demo-video.mp4](https://github.com/aripintu/long-tail-due-diligence-agent/blob/main/demo-video.mp4)
+It runs `python3 agent.py --token JUP` live, shows the sourced memo, and  the holder/security section unlocked by the Analyst key.
 
 ## How CoinGecko API is used
 
